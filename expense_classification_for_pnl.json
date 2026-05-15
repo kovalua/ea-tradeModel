@@ -1,0 +1,297 @@
+{
+  "dataset": {
+    "code": "DIM_EXPENSE_PNL_CLASSIFICATION",
+    "name_ua": "Класифікація витрат для PnL",
+    "name_en": "Expense Classification for PnL"
+  },
+  "items": [
+    {
+      "expense_type_ua": "Інспектування локомотивів",
+      "expense_type_en": "Locomotive Inspection",
+      "pnl_block_ua": "Наземна логістика",
+      "pnl_block_en": "Inland Logistics",
+      "pnl_group_ua": "Залізниця",
+      "pnl_group_en": "Rail",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Активне вентилювання",
+      "expense_type_en": "Active Ventilation",
+      "pnl_block_ua": "Зберігання",
+      "pnl_block_en": "Storage",
+      "pnl_group_ua": "Доробка / обробка",
+      "pnl_group_en": "Conditioning / Processing",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Аналіз на ГМО і показники безпеки",
+      "expense_type_en": "GMO and Safety Testing",
+      "pnl_block_ua": "Контроль якості",
+      "pnl_block_en": "Quality Control",
+      "pnl_group_ua": "Лабораторія",
+      "pnl_group_en": "Laboratory",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Аналізи",
+      "expense_type_en": "Laboratory Tests",
+      "pnl_block_ua": "Контроль якості",
+      "pnl_block_en": "Quality Control",
+      "pnl_group_ua": "Лабораторія",
+      "pnl_group_en": "Laboratory",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Виписка складської квитанції",
+      "expense_type_en": "Warehouse Receipt Issuance",
+      "pnl_block_ua": "Митно-документальні витрати",
+      "pnl_block_en": "Customs and Documentation Costs",
+      "pnl_group_ua": "Складські документи",
+      "pnl_group_en": "Warehouse Documents",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Відвантаження",
+      "expense_type_en": "Outbound Handling",
+      "pnl_block_ua": "Зберігання",
+      "pnl_block_en": "Storage",
+      "pnl_group_ua": "Відвантаження",
+      "pnl_group_en": "Outbound Handling",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Відшкодування доп.витрат",
+      "expense_type_en": "Additional Cost Reimbursement",
+      "pnl_block_ua": "Коригування",
+      "pnl_block_en": "Adjustments",
+      "pnl_group_ua": "Відшкодування / коригування",
+      "pnl_group_en": "Reimbursements / Adjustments",
+      "pnl_sign": 1
+    },
+    {
+      "expense_type_ua": "Відшкодування карантин",
+      "expense_type_en": "Quarantine Reimbursement",
+      "pnl_block_ua": "Коригування",
+      "pnl_block_en": "Adjustments",
+      "pnl_group_ua": "Відшкодування / коригування",
+      "pnl_group_en": "Reimbursements / Adjustments",
+      "pnl_sign": 1
+    },
+    {
+      "expense_type_ua": "Демередж",
+      "expense_type_en": "Demurrage",
+      "pnl_block_ua": "Морська логістика",
+      "pnl_block_en": "Sea Logistics",
+      "pnl_group_ua": "Демередж",
+      "pnl_group_en": "Demurrage",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Диспач",
+      "expense_type_en": "Dispatch",
+      "pnl_block_ua": "Морська логістика",
+      "pnl_block_en": "Sea Logistics",
+      "pnl_group_ua": "Диспач",
+      "pnl_group_en": "Dispatch",
+      "pnl_sign": 1
+    },
+    {
+      "expense_type_ua": "Документальне оформлення",
+      "expense_type_en": "Document Processing",
+      "pnl_block_ua": "Митно-документальні витрати",
+      "pnl_block_en": "Customs and Documentation Costs",
+      "pnl_group_ua": "Документальні витрати",
+      "pnl_group_en": "Documentation Costs",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Забирання вагонів",
+      "expense_type_en": "Wagon Pickup",
+      "pnl_block_ua": "Наземна логістика",
+      "pnl_block_en": "Inland Logistics",
+      "pnl_group_ua": "Залізниця",
+      "pnl_group_en": "Rail",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Зберігання",
+      "expense_type_en": "Storage",
+      "pnl_block_ua": "Зберігання",
+      "pnl_block_en": "Storage",
+      "pnl_group_ua": "Зберігання",
+      "pnl_group_en": "Storage",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Комплексна ставка",
+      "expense_type_en": "Composite Rate",
+      "pnl_block_ua": "Зберігання",
+      "pnl_block_en": "Storage",
+      "pnl_group_ua": "Комплексна ставка",
+      "pnl_group_en": "Composite Rate",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Маневрові роботи",
+      "expense_type_en": "Shunting Operations",
+      "pnl_block_ua": "Наземна логістика",
+      "pnl_block_en": "Inland Logistics",
+      "pnl_group_ua": "Залізниця",
+      "pnl_group_en": "Rail",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Оренда складу",
+      "expense_type_en": "Warehouse Rent",
+      "pnl_block_ua": "Портові витрати",
+      "pnl_block_en": "Port Costs",
+      "pnl_group_ua": "Портове зберігання",
+      "pnl_group_en": "Port Storage",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Отримання дозвільних документів",
+      "expense_type_en": "Permits and Authorizations",
+      "pnl_block_ua": "Митно-документальні витрати",
+      "pnl_block_en": "Customs and Documentation Costs",
+      "pnl_group_ua": "Дозвільні документи",
+      "pnl_group_en": "Permits and Authorizations",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Оформлення ВМД/ПМД",
+      "expense_type_en": "Customs Declaration Processing",
+      "pnl_block_ua": "Митно-документальні витрати",
+      "pnl_block_en": "Customs and Documentation Costs",
+      "pnl_group_ua": "Митні витрати",
+      "pnl_group_en": "Customs Costs",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Очистка",
+      "expense_type_en": "Cleaning",
+      "pnl_block_ua": "Зберігання",
+      "pnl_block_en": "Storage",
+      "pnl_group_ua": "Доробка / обробка",
+      "pnl_group_en": "Conditioning / Processing",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Перевалка",
+      "expense_type_en": "Transshipment",
+      "pnl_block_ua": "Портові витрати",
+      "pnl_block_en": "Port Costs",
+      "pnl_group_ua": "Перевалка",
+      "pnl_group_en": "Transshipment",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Переоформлення партії",
+      "expense_type_en": "Batch Reassignment",
+      "pnl_block_ua": "Митно-документальні витрати",
+      "pnl_block_en": "Customs and Documentation Costs",
+      "pnl_group_ua": "Документальні витрати",
+      "pnl_group_en": "Documentation Costs",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Подача вагонів",
+      "expense_type_en": "Wagon Supply",
+      "pnl_block_ua": "Наземна логістика",
+      "pnl_block_en": "Inland Logistics",
+      "pnl_group_ua": "Залізниця",
+      "pnl_group_en": "Rail",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Подача/забирання вагонів власним тепловозом",
+      "expense_type_en": "Wagon Supply and Pickup by Own Locomotive",
+      "pnl_block_ua": "Наземна логістика",
+      "pnl_block_en": "Inland Logistics",
+      "pnl_group_ua": "Залізниця",
+      "pnl_group_en": "Rail",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Послуги автотранспорту",
+      "expense_type_en": "Road Transport Services",
+      "pnl_block_ua": "Наземна логістика",
+      "pnl_block_en": "Inland Logistics",
+      "pnl_group_ua": "Авто",
+      "pnl_group_en": "Road Transport",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Приймання",
+      "expense_type_en": "Inbound Handling",
+      "pnl_block_ua": "Зберігання",
+      "pnl_block_en": "Storage",
+      "pnl_group_ua": "Приймання",
+      "pnl_group_en": "Inbound Handling",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Рециркуляція (термінал)",
+      "expense_type_en": "Recirculation at Terminal",
+      "pnl_block_ua": "Портові витрати",
+      "pnl_block_en": "Port Costs",
+      "pnl_group_ua": "Портова обробка",
+      "pnl_group_en": "Port Handling",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Страхування вантажу",
+      "expense_type_en": "Cargo Insurance",
+      "pnl_block_ua": "Страхування",
+      "pnl_block_en": "Insurance",
+      "pnl_group_ua": "Страхування вантажу",
+      "pnl_group_en": "Cargo Insurance",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Сушіння",
+      "expense_type_en": "Drying",
+      "pnl_block_ua": "Зберігання",
+      "pnl_block_en": "Storage",
+      "pnl_group_ua": "Доробка / обробка",
+      "pnl_group_en": "Conditioning / Processing",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Сюрвеєрські витрати(сертифікація)",
+      "expense_type_en": "Surveyor Costs / Certification",
+      "pnl_block_ua": "Контроль якості",
+      "pnl_block_en": "Quality Control",
+      "pnl_group_ua": "Інспекція / сертифікація",
+      "pnl_group_en": "Inspection / Certification",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Транспортно-експедиторські залізничні послуги",
+      "expense_type_en": "Rail Forwarding Services",
+      "pnl_block_ua": "Наземна логістика",
+      "pnl_block_en": "Inland Logistics",
+      "pnl_group_ua": "Залізниця",
+      "pnl_group_en": "Rail",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Фрахт",
+      "expense_type_en": "Freight",
+      "pnl_block_ua": "Морська логістика",
+      "pnl_block_en": "Sea Logistics",
+      "pnl_group_ua": "Фрахт / морська логістика",
+      "pnl_group_en": "Freight / Sea Logistics",
+      "pnl_sign": -1
+    },
+    {
+      "expense_type_ua": "Фумігація (термінал)",
+      "expense_type_en": "Fumigation at Terminal",
+      "pnl_block_ua": "Портові витрати",
+      "pnl_block_en": "Port Costs",
+      "pnl_group_ua": "Портова обробка",
+      "pnl_group_en": "Port Handling",
+      "pnl_sign": -1
+    }
+  ]
+}
